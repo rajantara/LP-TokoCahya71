@@ -143,6 +143,7 @@ section{padding:100px 5%}
 .section-label{display:inline-flex;align-items:center;gap:8px;color:var(--gold);font-size:.8125rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;margin-bottom:16px}
 .section-label::before{content:'';display:block;width:24px;height:1.5px;background:var(--gold)}
 .section-title{font-size:clamp(2rem,4vw,3rem);font-weight:700;letter-spacing:-1.5px;line-height:1.15;color:var(--text)}
+.text-center{text-align:center}
 .section-sub{font-size:1.0625rem;color:var(--text3);margin-top:12px;max-width:560px;line-height:1.7}
 
 /* ABOUT */
